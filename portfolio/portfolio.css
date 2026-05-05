@@ -1,0 +1,73 @@
+:root {
+    --primary-color: #2c3e50;
+    --accent-color: #d4edda; /* Light green from your image */
+    --text-color: #333;
+    --bg-color: #f4f7f6;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+header {
+    background: var(--primary-color);
+    color: white;
+    padding: 60px 0;
+    text-align: center;
+}
+
+header h1 { margin: 0; font-size: 2.5rem; }
+.subtitle { font-style: italic; opacity: 0.9; }
+
+section {
+    background: white;
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h2 {
+    border-left: 5px solid #28a745;
+    padding-left: 10px;
+    color: var(--primary-color);
+}
+
+/* Skill Bars */
+.skill-bar { margin-bottom: 15px; }
+.bar {
+    background: #eee;
+    border-radius: 10px;
+    height: 10px;
+    width: 100%;
+}
+.fill {
+    background: #28a745;
+    height: 10px;
+    border-radius: 10px;
+}
+
+/* Timeline */
+.timeline { list-style: none; padding: 0; }
+.timeline li {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+    color: #666;
+}
